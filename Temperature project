@@ -1,0 +1,25 @@
+# Exercise A: The Temperature Converter (Variables & Math)
+
+# 1. Ask the user to input a temperature in Celsius.
+# Use input() to get user input, and float() to convert the string input to a usable number (float).
+try:
+    celsius_str = input("Enter the temperature in Celsius (°C): ")
+    celsius = float(celsius_str)
+
+    # 2. Convert it to Fahrenheit using the formula: F = (C * 1.8) + 32
+    fahrenheit = (celsius * 1.8) + 32
+
+    # 3. Output the result.
+    # Use f-strings for clear output formatting.
+    print(f"The temperature {celsius}°C is equal to {fahrenheit:.2f}°F.") # Using :.2f to format Fahrenheit to two decimal places
+
+    # 4. Bonus: If the temperature is below 0°C, print "Freezing!". If it's above 30°C, print "Hot!".
+    if celsius < 0:
+        print("Freezing!")
+    elif celsius > 30:
+        print("Hot!")
+
+except ValueError:
+    # Handle cases where the user enters non-numeric input
+    print("Invalid input. Please enter a numerical value for the temperature.")
+
